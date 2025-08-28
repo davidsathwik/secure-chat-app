@@ -1,0 +1,14 @@
+# Python / virtualenv
+venv/
+__pycache__/
+*.pyc
+
+# Private keys & local registry (DO NOT commit)
+keys/
+registry.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+.env
